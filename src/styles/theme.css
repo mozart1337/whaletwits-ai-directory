@@ -1,0 +1,25 @@
+/* WhaleTwits — VideoLab Pink Tech sRGB tokens. The ONLY place colours, type and core metrics are defined. */
+:root {
+  --wt-bg: #FFBDF6;          /* primary background */
+  --wt-grid: #DF9ED8;        /* engineering grid, fine dividers, subtle outlines */
+  --wt-ink: #171217;         /* primary text, technical panels, strong buttons, selected controls */
+  --wt-ink-2: #62405B;       /* secondary labels, descriptions, metadata */
+  --wt-surface: #FFF5FC;     /* interface surfaces, modal, inverse text on dark buttons */
+  --wt-accent: #A42F86;      /* decorative emphasis, focus rings, important interactive details */
+
+  --wt-font-display: 'Space Grotesk', system-ui, sans-serif;   /* 700: wordmark, headings, principal actions */
+  --wt-font-body: 'Space Grotesk', system-ui, sans-serif;      /* 500: body and controls */
+  --wt-font-mono: 'JetBrains Mono', ui-monospace, monospace;   /* counts, limits, money, dates (tabular) */
+
+  --wt-grid-step: 36px;
+  --wt-content: 1060px;
+  --wt-gutter: clamp(16px, 2.2vw, 24px);
+  --wt-header-h: 54px;
+  --wt-radius-card: 16px;
+  --wt-radius-ctl: 12px;
+  --wt-shadow-card: 0 1px 0 rgba(23, 18, 23, 0.04), 0 6px 18px -10px rgba(98, 64, 91, 0.35);
+  --wt-shadow-lift: 0 2px 0 rgba(23, 18, 23, 0.05), 0 14px 28px -14px rgba(98, 64, 91, 0.45);
+  --wt-satin: linear-gradient(180deg, #FFF8FD 0%, var(--wt-surface) 60%, #FDEFF9 100%);
+  --wt-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  color-scheme: light;
+}
